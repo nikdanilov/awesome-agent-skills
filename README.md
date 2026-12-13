@@ -58,6 +58,7 @@ First-party `SKILL.md` collections maintained by framework, cloud, and developer
 Focused, high-craft skill repositories created by domain practitioners across engineering, security, design, and growth.
 
 - [Emil Kowalski Skills](https://github.com/emilkowalski/skills) - Design-engineering skills focused on UI craft, spring animations, micro-interactions, and eliminating generic visual slop.
+- [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin) - 32 skills for monitoring posts and comments, planning approved LinkedIn content, reviewing outbound drafts, and managing sales opportunities.
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Technical marketing workflows by Corey Haines covering CRO, SEO, copywriting, onboarding, and analytics.
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) - Practical engineering workflow skills (`/tdd`, `/to-spec`, debugging loops, and architecture checks) by the creator of Total TypeScript.
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Security research and auditing skills from Trail of Bits for vulnerability detection, smart-contract review, and supply-chain analysis.
